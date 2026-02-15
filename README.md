@@ -21,7 +21,7 @@ top-performing categories, and areas needing improvement.
 - Monthly and yearly sales comparison
 
 ##  Dashboard Preview
-![Dashboard](Dashboard.png)
+![Dashboard](Sales Performance.PNG)
 
 ##  Files Included
 - Sales_Performance_Dashboard.xlsx 

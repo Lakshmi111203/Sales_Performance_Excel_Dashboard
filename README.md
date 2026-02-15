@@ -23,9 +23,6 @@ top-performing categories, and areas needing improvement.
 ##  Dashboard Preview
 ![Dashboard](Sales Performance.PNG)
 
-##  Files Included
-- Sales_Performance_Dashboard.xlsx 
-- Dashboard.png
 
 ## Key Skills Demonstrated
 - Data cleaning and structuring in Excel
